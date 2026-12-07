@@ -11,7 +11,8 @@ const items=[
 {"id":"animals-weekly-20261110-giraffe","name":"기린","image":"images/animals/giraffe-20261110.png","thumbnail":"thumbnails/animals/giraffe-20261110.webp"},
 {"id":"animals-weekly-20261117-rhinoceros","name":"코뿔소","image":"images/animals/rhinoceros-20261117.png","thumbnail":"thumbnails/animals/rhinoceros-20261117.webp"},
 {"id":"animals-weekly-20261124-hippopotamus","name":"하마","image":"images/animals/hippopotamus-20261124.png","thumbnail":"thumbnails/animals/hippopotamus-20261124.webp"},
-{"id":"animals-weekly-20261201-koala","name":"코알라","image":"images/animals/koala-20261201.png","thumbnail":"thumbnails/animals/koala-20261201.webp"}
+{"id":"animals-weekly-20261201-koala","name":"코알라","image":"images/animals/koala-20261201.png","thumbnail":"thumbnails/animals/koala-20261201.webp"},
+{"id":"animals-weekly-20261208-panda","name":"판다","image":"images/animals/panda-20261208.png","thumbnail":"thumbnails/animals/panda-20261208.webp"}
 ];
 const food=[
 {name:'도넛',image:'images/food/donut.png',thumbnail:'thumbnails/food/donut.webp'},
