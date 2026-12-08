@@ -26,7 +26,8 @@ const food=[
 {"id":"food-weekly-20261111-onigiri","name":"삼각 주먹밥","image":"images/food/onigiri-20261111.png","thumbnail":"thumbnails/food/onigiri-20261111.webp"},
 {"id":"food-weekly-20261118-dumpling","name":"만두","image":"images/food/dumpling-20261118.png","thumbnail":"thumbnails/food/dumpling-20261118.webp"},
 {"id":"food-weekly-20261125-pretzel","name":"프레첼","image":"images/food/pretzel-20261125.png","thumbnail":"thumbnails/food/pretzel-20261125.webp"},
-{"id":"food-weekly-20261202-pudding","name":"푸딩","image":"images/food/pudding-20261202.png","thumbnail":"thumbnails/food/pudding-20261202.webp"}
+{"id":"food-weekly-20261202-pudding","name":"푸딩","image":"images/food/pudding-20261202.png","thumbnail":"thumbnails/food/pudding-20261202.webp"},
+{"id":"food-weekly-20261209-cream-bun","name":"크림빵","image":"images/food/cream-bun-20261209.png","thumbnail":"thumbnails/food/cream-bun-20261209.webp"}
 ];
 const produce=[
 {name:'사과',image:'images/produce/apple.png',thumbnail:'thumbnails/produce/apple.webp'},
