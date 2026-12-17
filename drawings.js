@@ -45,7 +45,7 @@ const produce=[
 {"id":"produce-weekly-20261126-pineapple","name":"파인애플","image":"images/produce/pineapple-20261126-v2.png","thumbnail":"thumbnails/produce/pineapple-20261126-v2.webp"},
 {"id":"produce-weekly-20261203-grapes","name":"포도","image":"images/produce/grapes-20261203.png","thumbnail":"thumbnails/produce/grapes-20261203.webp"},
 {"id":"produce-weekly-20261210-peach","name":"복숭아","image":"images/produce/peach-20261210.png","thumbnail":"thumbnails/produce/peach-20261210.webp"},
-{"id":"produce-weekly-20261217-lemon","name":"레몬","image":"images/produce/lemon-20261217.png","thumbnail":"thumbnails/produce/lemon-20261217.webp"}
+{"id":"produce-weekly-20261217-lemon","name":"레몬","image":"images/produce/lemon-20261217-v2.png","thumbnail":"thumbnails/produce/lemon-20261217-v2.webp"}
 ];
 const vehicles=[
 {name:'자동차',image:'images/vehicles/car.png',thumbnail:'thumbnails/vehicles/car.webp'},
