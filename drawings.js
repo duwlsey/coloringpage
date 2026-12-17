@@ -75,7 +75,8 @@ const ocean=[
 {"id":"ocean-weekly-20261113-hermit-crab","name":"소라게","image":"images/ocean/hermit-crab-20261113.png","thumbnail":"thumbnails/ocean/hermit-crab-20261113.webp"},
 {"id":"ocean-weekly-20261120-seashell","name":"조개껍데기","image":"images/ocean/seashell-20261120.png","thumbnail":"thumbnails/ocean/seashell-20261120.webp"},
 {"id":"ocean-weekly-20261127-crab","name":"게","image":"images/ocean/crab-20261127.png","thumbnail":"thumbnails/ocean/crab-20261127.webp"},
-{"id":"ocean-weekly-20261211-jellyfish","name":"해파리","image":"images/ocean/jellyfish-20261211.png","thumbnail":"thumbnails/ocean/jellyfish-20261211.webp"}
+{"id":"ocean-weekly-20261211-jellyfish","name":"해파리","image":"images/ocean/jellyfish-20261211.png","thumbnail":"thumbnails/ocean/jellyfish-20261211.webp"},
+{"id":"ocean-weekly-20261218-clownfish","name":"흰동가리","image":"images/ocean/clownfish-20261218.png","thumbnail":"thumbnails/ocean/clownfish-20261218.webp"}
 ];
 const dinosaurs=[
 {name:'티라노사우루스',image:'images/dinosaurs/tyrannosaurus.png',thumbnail:'thumbnails/dinosaurs/tyrannosaurus.webp'},
@@ -89,7 +90,8 @@ const dinosaurs=[
 {"id":"dinosaurs-weekly-20261113-iguanodon","name":"이구아노돈","image":"images/dinosaurs/iguanodon-20261113.png","thumbnail":"thumbnails/dinosaurs/iguanodon-20261113.webp"},
 {"id":"dinosaurs-weekly-20261120-styracosaurus","name":"스티라코사우루스","image":"images/dinosaurs/styracosaurus-20261120.png","thumbnail":"thumbnails/dinosaurs/styracosaurus-20261120.webp"},
 {"id":"dinosaurs-weekly-20261127-diplodocus","name":"디플로도쿠스","image":"images/dinosaurs/diplodocus-20261127.png","thumbnail":"thumbnails/dinosaurs/diplodocus-20261127.webp"},
-{"id":"dinosaurs-weekly-20261211-allosaurus","name":"알로사우루스","image":"images/dinosaurs/allosaurus-20261211.png","thumbnail":"thumbnails/dinosaurs/allosaurus-20261211.webp"}
+{"id":"dinosaurs-weekly-20261211-allosaurus","name":"알로사우루스","image":"images/dinosaurs/allosaurus-20261211.png","thumbnail":"thumbnails/dinosaurs/allosaurus-20261211.webp"},
+{"id":"dinosaurs-weekly-20261218-carnotaurus","name":"카르노타우루스","image":"images/dinosaurs/carnotaurus-20261218.png","thumbnail":"thumbnails/dinosaurs/carnotaurus-20261218.webp"}
 ];
 const nature=[
 {name:'해바라기',image:'images/nature/sunflower.png',thumbnail:'thumbnails/nature/sunflower.webp'},
