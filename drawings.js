@@ -50,7 +50,8 @@ const produce=[
 {"id":"produce-weekly-20261203-grapes","name":"포도","image":"images/produce/grapes-20261203.png","thumbnail":"thumbnails/produce/grapes-20261203.webp"},
 {"id":"produce-weekly-20261210-peach","name":"복숭아","image":"images/produce/peach-20261210.png","thumbnail":"thumbnails/produce/peach-20261210.webp"},
 {"id":"produce-weekly-20261217-lemon","name":"레몬","image":"images/produce/lemon-20261217-v3.png","thumbnail":"thumbnails/produce/lemon-20261217-v3.webp"},
-{"id":"produce-weekly-20261224-corn","name":"옥수수","image":"images/produce/corn-20261224.png","thumbnail":"thumbnails/produce/corn-20261224.webp"}
+{"id":"produce-weekly-20261224-corn","name":"옥수수","image":"images/produce/corn-20261224.png","thumbnail":"thumbnails/produce/corn-20261224.webp"},
+{"id":"produce-weekly-20261231-watermelon","name":"수박","image":"images/produce/watermelon-20261231.png","thumbnail":"thumbnails/produce/watermelon-20261231.webp"}
 ];
 const vehicles=[
 {name:'자동차',image:'images/vehicles/car.png',thumbnail:'thumbnails/vehicles/car.webp'},
@@ -67,7 +68,8 @@ const vehicles=[
 {"id":"vehicles-weekly-20261203-fire-engine","name":"소방차","image":"images/vehicles/fire-engine-20261203.png","thumbnail":"thumbnails/vehicles/fire-engine-20261203.webp"},
 {"id":"vehicles-weekly-20261210-ambulance","name":"구급차","image":"images/vehicles/ambulance-20261210.png","thumbnail":"thumbnails/vehicles/ambulance-20261210.webp"},
 {"id":"vehicles-weekly-20261217-tractor","name":"트랙터","image":"images/vehicles/tractor-20261217.png","thumbnail":"thumbnails/vehicles/tractor-20261217.webp"},
-{"id":"vehicles-weekly-20261224-dump-truck","name":"덤프트럭","image":"images/vehicles/dump-truck-20261224.png","thumbnail":"thumbnails/vehicles/dump-truck-20261224.webp"}
+{"id":"vehicles-weekly-20261224-dump-truck","name":"덤프트럭","image":"images/vehicles/dump-truck-20261224.png","thumbnail":"thumbnails/vehicles/dump-truck-20261224.webp"},
+{"id":"vehicles-weekly-20261231-concrete-mixer","name":"레미콘","image":"images/vehicles/concrete-mixer-20261231.png","thumbnail":"thumbnails/vehicles/concrete-mixer-20261231.webp"}
 ];
 const ocean=[
 {name:'고래',image:'images/ocean/whale.png',thumbnail:'thumbnails/ocean/whale.webp'},
